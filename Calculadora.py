@@ -62,7 +62,7 @@ def main():
         else:  # opción == "4"
             resultado = dividir(numero1, numero2)
 
-        print(f"Resultado: {resultado}")
+        print(f"Respuesta: {resultado}")
 
 
 if __name__ == "__main__":
